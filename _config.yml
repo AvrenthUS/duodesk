@@ -1,0 +1,5 @@
+# Public website for DuoDesk (support + privacy), published with GitHub Pages from a separate
+# public repository (avrenth/duodesk). Contains no app code. Source of truth: this folder.
+title: DuoDesk
+description: Your Mac, folded into a pocket — by Avrenth
+theme: minima
