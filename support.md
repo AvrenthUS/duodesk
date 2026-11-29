@@ -13,7 +13,7 @@ DuoDesk is made by **Avrenth**.
 
 ## Getting started
 
-1. **On your Mac (macOS 14 or later):** [download](https://github.com/AvrenthUS/duodesk/releases/latest/download/DuoDesk-Companion.dmg) and open the free **DuoDesk Companion**. A DuoDesk
+1. **On your Mac (macOS 14 or later):** [download](https://github.com/AvrenthUS/duodesk/releases/latest/download/DuoDesk-Companion.dmg) and open the free **DuoDesk Companion**, drag it into **Applications**, then open it from there. A DuoDesk
    icon appears in the menu bar. Grant **Screen Recording**, **Accessibility** and, when asked,
    **Audio Capture** — DuoDesk needs these to show your screen, control the Mac and play its sound.
 2. **On your iPhone:** open DuoDesk and allow **Local Network** access.
